@@ -1,0 +1,6 @@
+@BancoMakers_HostAddress = http://localhost:5103
+
+GET {{BancoMakers_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

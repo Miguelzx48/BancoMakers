@@ -1,0 +1,119 @@
+# Archivos de compilación y salida
+bin/
+obj/
+build/
+*.suo
+*.user
+*.sln.docstates
+*.aps
+*.sdf
+*.opensdf
+*.pdb
+*.mdb
+*.dll
+*.exe
+*.out
+*.app
+*.manifest
+*.publish/
+*.Publish.Web/
+*.pubxml
+
+# Archivos de configuración de usuario
+*.csproj.user
+*.pubxml.user
+
+# Archivos de configuración de entorno
+web.config
+.env
+.env.local
+.env.*.local
+
+# Archivos de logs
+*.log
+logs/
+*.log.*
+log/
+
+# Archivos de pruebas
+testResults/
+coverage/
+*.trx
+*.coverage
+*.coveragexml
+
+# Archivos de Visual Studio
+.vscode/
+*.code-workspace
+*.vs/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+*.VC.opendb
+*.VC.db
+
+# Archivos de JetBrains Rider
+.idea/
+*.iml
+
+# Archivos de paquetes NuGet
+packages/
+*.nupkg
+.nuget/
+*.snupkg
+
+# Archivos de caché de MSBuild
+MSBuild/
+*.msbuild
+*.msbuildproj
+*.metaproj
+*.shproj
+*.csproj.metaproj
+
+# Archivos de publicación
+[Pp]ublish/
+[Pp]ublish[Pp]rofiles/
+[Pp]ublish[Pp]rofile/
+*.pubxml
+*.publishproj
+
+# Archivos de Azure
+*.azcli
+*.azurePipelines.yml
+
+# Archivos de caché del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de lock (si usas uno específico, mantén el correspondiente)
+# project.lock.json
+# packages.lock.json
+
+# Archivos de configuración de secretos
+secrets/
+*.secret
+*.secrets
+
+# Archivos de datos de Entity Framework Migrations
+/Migrations/*.cs
+!/Migrations/*.cs  # Si deseas incluir archivos de migración específicos, ajusta esto
+
+# Archivos de certificados
+*.cer
+*.crt
+*.key
+*.pfx
+
+# Archivos temporales
+*.tmp
+*.bak
+*.cache
+*.temp
+*.tmpproj
+
+# Archivos de configuración de herramientas locales
+toolset/
+*.toolset
